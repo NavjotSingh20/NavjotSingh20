@@ -8,14 +8,11 @@
   <a href="https://github.com/NavjotSingh20">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+  <a href="https://www.linkedin.com/in/singhnavjot20/">
     <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin-white" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:navjothans2005@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-1F2937?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
 </p>
 
@@ -59,6 +56,5 @@ I'm a Computer Engineering student building software across **full-stack web dev
 ## Connect
 
 - **GitHub:** [github.com/NavjotSingh20](https://github.com/NavjotSingh20)
-- **LinkedIn:** [Add your LinkedIn URL](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME)
-- **Email:** [Add your email](mailto:YOUR_EMAIL)
-- **Portfolio:** [Add your portfolio URL](https://YOUR_PORTFOLIO_URL)
+- **LinkedIn:** [linkedin.com/in/singhnavjot20](https://www.linkedin.com/in/singhnavjot20/)
+- **Email:** [navjothans2005@gmail.com](mailto:navjothans2005@gmail.com)
